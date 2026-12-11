@@ -6,6 +6,7 @@
 - [Chicken Carbonara](chicken_carbonara.md)
 - [Chocolate Chip Cookies](chocolate_chip_cookies.md)
 - [Devil's Food Cake](devils_food_cake.md)
+- [Egg Salad](egg_salad.md)
 - [French Bread](french_bread.md)
 - [Fried Rice](fried_rice.md)
 - [Molasses Crinkles](molasses_crinkles.md)
